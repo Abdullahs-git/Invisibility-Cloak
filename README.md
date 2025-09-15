@@ -24,9 +24,9 @@ It applies computer vision techniques to replace a specific color (like red) wit
 
 ## 📂 Project Structure
 invisibility-cloak/
-│-- cloak.py # Main Python script
-│-- requirements.txt # List of dependencies
-│-- README.md # Project documentation
+-- cloak.py # Main Python script
+-- requirements.txt # List of dependencies
+-- README.md # Project documentation
 
 ---
 
