@@ -24,7 +24,7 @@ It applies computer vision techniques to replace a specific color (like red) wit
 
 ## 📂 Project Structure
 invisibility-cloak/
--- cloak.py # Main Python script
+-- invisibility_cloak.py # Main Python script
 -- requirements.txt # List of dependencies
 -- README.md # Project documentation
 
@@ -43,7 +43,7 @@ invisibility-cloak/
    ```
 
    ```bash
-   python cloak.py
+   python invisibility_cloak.py
    ```
 ## 📌 Future Improvements
 - Add more robust **ML/DL-based background segmentation**  
